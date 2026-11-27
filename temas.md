@@ -29,7 +29,7 @@ para reconocer los éxitos femeninos en estos ámbitos y poner de relieve su con
 
 ![Ada Lovelace](capturas/ada1.jpg){: width="300"}
 
-*PIE DE FOTO. Imagen: Alfred Edward Chalon [wikimedia commons](https://commons.wikimedia.org/w/index.phptitle=Special:Search&search=Ada+Lovelace&ns0=1&ns6=1&ns12=1&ns14=1&ns100=1&ns106=1#/media/File:Ada_Lovelace_portrait.jpg)
+*Imagen: Alfred Edward Chalon [wikimedia commons](https://commons.wikimedia.org/w/index.phptitle=Special:Search&search=Ada+Lovelace&ns0=1&ns6=1&ns12=1&ns14=1&ns100=1&ns106=1#/media/File:Ada_Lovelace_portrait.jpg)
 
 ### 27/11 · Voyager 1
 La Voyager 1 es una sonda espacial de la NASA lanzada el 5 de septiembre de 1977 desde Cabo Cañaveral. Fue creada para explorar Júpiter y Saturno y actualmente viaja por el espacio interestelar. 
@@ -46,10 +46,10 @@ Como curiosidad, lleva un disco de oro con sonidos, música, imágenes y saludos
 | Años de viaje | 49 AÑOS |
 
 ![Voyager](capturas/Voyager.jpg){: width="640"}
-*PIE DE FOTO. Imagen: NASA/JPL, [Wikimedia Commons]([DIRECCIÓN DE LA PÁGINA DE LA IMAGEN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/960px-Voyager_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail))*
+*Imagen: NASA/JPL, [Wikimedia Commons]([DIRECCIÓN DE LA PÁGINA DE LA IMAGEN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/960px-Voyager_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail))*
 
 **Mi Disco de Oro 2026**
 
-- **Lo que pondría:** IMAGEN, CANCIÓN Y/O FRASE.
+- **Lo que pondría:** pondría alguna canción española
 - **En qué idioma:** español
-- **En qué formato:** FORMATO.
+- **En qué formato:** las canciones en un disco 
