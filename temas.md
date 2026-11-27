@@ -30,3 +30,15 @@ para reconocer los éxitos femeninos en estos ámbitos y poner de relieve su con
 ![Ada Lovelace](capturas/ada1.jpg){: width="300"}
 
 *PIE DE FOTO. Imagen: Alfred Edward Chalon [wikimedia commons](https://commons.wikimedia.org/w/index.phptitle=Special:Search&search=Ada+Lovelace&ns0=1&ns6=1&ns12=1&ns14=1&ns100=1&ns106=1#/media/File:Ada_Lovelace_portrait.jpg)
+
+### 27/11 · Voyager 1
+La Voyager 1 es una sonda espacial no tripulada de la NASA. 
+Fue construida para explorar los planetas más alejados del Sol, especialmente Júpiter y Saturno. 
+Se lanzó el 5 de septiembre de 1977 desde Cabo Cañaveral. 
+Actualmente viaja por el espacio interestelar, fuera de la burbuja de influencia del Sol. 
+La Voyager 1 es noticia porque el 18 de noviembre de 2026 alcanzó una distancia de un día luz de la Tierra. 
+Esto significa que está a unos 25.900 millones de kilómetros y que sus señales de radio tardan 24 horas en llegar hasta nosotros.
+Además, la NASA está investigando un problema reciente: desde el 14 de noviembre la sonda dejó de enviar datos científicos y técnicos, aunque sigue transmitiendo una señal de radio.
+La Voyager 1 lleva un disco de oro que contiene sonidos, música, imágenes y saludos de diferentes culturas de nuestro planeta.
+Se creó como una especie de mensaje para que, si alguna civilización extraterrestre encuentra la nave algún día, pueda conocer cómo es la vida en la Tierra. 
+
