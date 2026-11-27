@@ -41,4 +41,4 @@ Esto significa que está a unos 25.900 millones de kilómetros y que sus señale
 Además, la NASA está investigando un problema reciente: desde el 14 de noviembre la sonda dejó de enviar datos científicos y técnicos, aunque sigue transmitiendo una señal de radio.
 La Voyager 1 lleva un disco de oro que contiene sonidos, música, imágenes y saludos de diferentes culturas de nuestro planeta.
 Se creó como una especie de mensaje para que, si alguna civilización extraterrestre encuentra la nave algún día, pueda conocer cómo es la vida en la Tierra. 
-
+![Voyager](capturas/Voyager.jpg){: width="300"} 
