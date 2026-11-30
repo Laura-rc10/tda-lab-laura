@@ -45,11 +45,11 @@ Como curiosidad, lleva un disco de oro con sonidos, música, imágenes y saludos
 | Lo que tarda su señal en llegar | 24 HORAS |
 | Años de viaje | 49 AÑOS |
 
-![Voyager](capturas/Voyager.jpg){: width="640"}
+![Voyager](capturas/Voyager.jpg){: width="300"}
 *Imagen: NASA/JPL, [Wikimedia Commons]([DIRECCIÓN DE LA PÁGINA DE LA IMAGEN](https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/960px-Voyager_spacecraft.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail))*
 
 **Mi Disco de Oro 2026**
 
-- **Lo que pondría:** pondría alguna canción española
+- **Lo que pondría:** pondría alguna canción española, por ejemplo un beso y una flor de Nino bravo
 - **En qué idioma:** español
-- **En qué formato:** las canciones en un disco 
+- **En qué formato:** En forma de disco 
